@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.container{
+    background: #fff;
+    padding:40px;
+    border-radius: 10px;
+}
+.result_images{
+    display: flex;
+    column-gap: 7rem;
+}
+.result_images img{
+    width: 100px;
+}
+.user_result img{
+    transform: rotate(90deg);
+}
+.cpu_result img{
+    transform: rotate(-90deg) rotateY(180deg);
+}
+.result{
+    font-size: 25px;
+    color: #7d2ae3;
+    margin-top: 1rem;
+}
+.option_image img{
+    width: 50px;
+}
+.option_images{
+    display: flex;
+    column-gap: 1rem;
+    align-items: center;
+    margin-top: 2.5rem;
+    justify-content: space-between;
+}
+.option_image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+.option_image p{
+    color: #7d2ae3;
+    font-size: 1.2rem;
+}
+.reset_btn{
+    background: #7d2ae3;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 2rem;
+    transition: all 0.3s ease;
+}
+.reset_btn:hover{
+    background: #5f1fa3;
+    transform: scale(1.05);
+}
+.reset_btn:active{
+    transform: scale(0.98);
+}
