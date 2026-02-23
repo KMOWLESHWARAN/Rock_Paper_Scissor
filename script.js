@@ -7,28 +7,21 @@ optionImages=document.querySelectorAll(".option_image");
 optionImages.forEach((image,index)=>{
     image.addEventListener("click",() =>{
         image.classList.add("active");
-
         optionImages.forEach((image2,index2) =>{
             
             index !== index2 && image2.classList.remove("active"); 
         });
-        
         gameContainer.classList.add("start");
-
         let time=setTimeout(() =>{
             gameContainer.classList.remove("start");
             let imageSrc=image.querySelector("img").src;
             userResult.src=imageSrc;
             
-
             let randomNumber = Math.floor(Math.random()*3);
-
             let cpuImages =["images/rock.png","images/paper.png","images/scissors.png"];
             cupResult.src=cpuImages[randomNumber];
-
             let cpuValue=["R","P","S"][randomNumber];
             let userValue=["R","P","S"][index];
-
             let outcomes={
                 RR: "Draw",
                 RP: "Cpu",
@@ -40,9 +33,7 @@ optionImages.forEach((image,index)=>{
                 SR: "User",
                 SP: "Cpu"
             };
-
             let outComeValue=outcomes[userValue+cpuValue];
-
             result.textContent=userValue === cpuValue ? "Match Draw" : `${outComeValue} Won`;
             },200);
     });
