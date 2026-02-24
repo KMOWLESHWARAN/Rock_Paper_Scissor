@@ -16,6 +16,19 @@ body{
     padding:40px;
     border-radius: 10px;
 }
+.score_board{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #7d2ae3;
+}
+.score_board .score{
+    padding: 10px 20px;
+    background: #f0e6ff;
+    border-radius: 8px;
+}
 .result_images{
     display: flex;
     column-gap: 7rem;
